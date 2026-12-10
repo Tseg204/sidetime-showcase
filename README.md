@@ -42,8 +42,6 @@ Most time trackers are built for teams, bills and reports. I wanted the opposite
   <img src="screenshots/04-tasks-light.png" width="250" alt="Tasks: search or add box, and a card of active tasks with coloured icons">
   &nbsp;
   <img src="screenshots/00-welcome-light.png" width="250" alt="The welcome sheet with the app icon and three short steps">
-  &nbsp;
-  <img src="screenshots/07-live-activity.png" width="250" alt="Live Activity on the lock screen: task, count-up time and a round Stop button">
 </p>
 
 ### Dark mode
@@ -52,6 +50,8 @@ Most time trackers are built for teams, bills and reports. I wanted the opposite
   <img src="screenshots/05-today-dark.png" width="250" alt="Today in dark mode, with the night wallpaper">
   &nbsp;
   <img src="screenshots/06-history-dark.png" width="250" alt="History day timeline in dark mode">
+  &nbsp;
+  <img src="screenshots/07-live-activity.png" width="250" alt="Live Activity on the lock screen: task, count-up time and a round Stop button">
 </p>
 
 ## Status
