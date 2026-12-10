@@ -16,7 +16,7 @@ Everything stays on the phone: no account, no sync, no tracking.
 
 ## Why
 
-Most time trackers are built for teams, bills and reports. I wanted the opposite: one screen, one big button, and an honest answer to "where did my day go?". It had to feel good to use every day, so smooth motion was a rule from the start.
+Most time trackers are built for teams, bills and reports. I wanted the opposite: one screen, one big button, and an honest answer to "where did my day go?". It had to feel good to use every day, so smooth motion a calm look had to be ticked.
 
 ## What it does
 
