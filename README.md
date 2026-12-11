@@ -1,8 +1,8 @@
-# Time Tracker
+# Sidetime
 
-A calm, simple time tracker for iPhone. Pick a task, press Start, press Stop, and see where your time went.
+A calm, personal stopwatch for iPhone. Pick a task, press Start, press Stop, and see where your time went.
 
-Everything stays on the phone: no account, no sync, no tracking.
+Built for one person tracking study, focus or side-project time. Everything stays on the phone: no account, no sync, no tracking.
 
 > The code is in a private repo. This page shows what the app does, how it looks, and how it was made. The data in the screenshots is made up.
 
@@ -16,7 +16,11 @@ Everything stays on the phone: no account, no sync, no tracking.
 
 ## Why
 
-Most time trackers are built for teams, bills and reports. I wanted the opposite: one screen, one big button, and an honest answer to "where did my day go?". It had to feel good to use every day, so smooth motion a calm look had to be ticked.
+It started as a simple stopwatch I wanted next to me while studying or working on personal projects. The iPhone Clock app counts up, then forgets everything when you reset it. Most time trackers go the other way: accounts, teams, billing, or Pomodoro timers that cut you off mid-thought.
+
+I wanted something in the middle: a quiet stopwatch that remembers your sessions and lays them out cleanly so you can look back at your day and week. It is built for one person tracking study, side projects or personal goals, not teams or client work.
+
+I built a web version first, then ran into a real problem: I forgot to stop a timer because a web app cannot show on the lock screen. Rebuilding it as a native iOS app fixed that with a Live Activity and a lock-screen Stop button.
 
 ## What it does
 
@@ -56,7 +60,7 @@ Most time trackers are built for teams, bills and reports. I wanted the opposite
 
 ## Status
 
-Working and in daily use on my own iPhone. It is not on the App Store.
+Working on my own iPhone. It is not on the App Store.
 
 iPhone only, iOS 26.
 
@@ -73,7 +77,7 @@ iPhone only, iOS 26.
 
 ## How it was made
 
-I'm learning how software gets made: planning, design, testing and shipping. I built Time Tracker with **Claude Code**, an AI coding assistant, which wrote the Swift code. My part was the product: what the app does, what to cut, how it looks and feels, and checking every screen on my own phone.
+I'm learning how software gets made: planning, design, testing and shipping. I built Sidetime with **Claude Code**, an AI coding assistant, which wrote the Swift code. My part was the product: what the app does, what to cut, how it looks and feels, and checking every screen on my own phone.
 
 How we worked:
 
